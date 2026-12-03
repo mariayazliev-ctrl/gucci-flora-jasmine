@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gucci Flora Gorgeous Jasmine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-root">
+      <header class="topbar-wrapper">
+        <nav class="topbar" aria-label="Головна навігація">
+          <button
+            id="burger-btn"
+            type="button"
+            class="topbar__burger"
+            aria-label="Відкрити меню"
+            aria-expanded="false"
+            aria-controls="mobile-menu"
+          >
+            <span class="topbar__burger-line"></span>
+            <span class="topbar__burger-line"></span>
+            <span class="topbar__burger-line"></span>
+          </button>
+
+          <ul class="topbar__links">
+            <li><a href="#about" class="topbar__link">Про аромат</a></li>
+            <li><a href="#notes" class="topbar__link">Ноти</a></li>
+            <li><a href="#history" class="topbar__link">Історія</a></li>
+            <li><a href="#characteristics" class="topbar__link">Характеристики</a></li>
+            <li><a href="#reviews" class="topbar__link">Відгуки</a></li>
+          </ul>
+
+          <button
+            id="open-cart-btn"
+            type="button"
+            class="topbar__cart-btn"
+            aria-label="Відкрити кошик"
+          >
+            <img
+              src="./assets/icon-cart.svg"
+              alt=""
+              width="24"
+              height="24"
+              class="topbar__cart-icon"
+              aria-hidden="true"
+            />
+            <span class="topbar__cart-label">Кошик</span>
+            <span id="cart-badge" class="topbar__cart-badge" hidden>0</span>
+          </button>
+        </nav>
+
+        <div id="mobile-menu" class="topbar__mobile-menu" hidden>
+          <ul class="topbar__mobile-list">
+            <li><a href="#about" class="topbar__mobile-link">Про аромат</a></li>
+            <li><a href="#notes" class="topbar__mobile-link">Ноти</a></li>
+            <li><a href="#history" class="topbar__mobile-link">Історія</a></li>
+            <li><a href="#characteristics" class="topbar__mobile-link">Характеристики</a></li>
+            <li><a href="#reviews" class="topbar__mobile-link">Відгуки</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <main>
+        <!-- Hero -->
+        <section class="hero" aria-label="Gucci Flora Gorgeous Jasmine">
+          <div class="hero__media" aria-hidden="true">
+            <img src="./assets/hero-bg.png" alt="" class="hero__img" />
+            <div class="hero__overlay"></div>
+          </div>
+
+          <h1 class="hero__title">
+            <span class="hero__title-gucci">GUCCI</span>
+            <span class="hero__title-flora">FLORA</span>
+            <span class="hero__title-jasmine">GORGEOUS JASMINE</span>
+          </h1>
+        </section>
+
+        <!-- Description Quote -->
+        <section id="about" class="description-section" aria-label="Про аромат">
+          <div class="description-section__inner">
+            <img src="./assets/divider.svg" alt="" class="section-divider" aria-hidden="true" />
+            <blockquote class="description-quote">
+              <p class="description-quote__text">
+                «Цей аромат — як шовкова сукня на голе тіло. Він відкривається яскравими цитрусовими нотами, але швидко розкривається жасмином, що пульсує в ритмі серця»
+              </p>
+              <footer class="description-quote__author">— Ольфакторна подорож</footer>
+            </blockquote>
+            <img src="./assets/divider.svg" alt="" class="section-divider" aria-hidden="true" />
+          </div>
+        </section>
+
+        <!-- Scent Notes -->
+        <section id="notes" class="scent-notes" aria-labelledby="notes-heading">
+          <div class="scent-notes__inner">
+            <h2 id="notes-heading" class="scent-notes__heading">Ноти аромату</h2>
+
+            <div class="scent-notes__grid">
+              <article class="scent-note">
+                <div class="scent-note__silhouette">
+                  <img
+                    src="./assets/note-top.png"
+                    alt="Силует флакона з мандаринами — початкові ноти"
+                    width="226"
+                    height="466"
+                    class="scent-note__img"
+                  />
+                </div>
+                <div class="scent-note__copy">
+                  <h3 class="scent-note__title">Початок</h3>
+                  <div class="scent-note__desc">
+                    <p>Яскравий і зухвалий: мандарин і бергамот іскряться свіжістю,</p>
+                    <p>а чорний перець додає пікантної інтриги</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="scent-note">
+                <div class="scent-note__silhouette">
+                  <img
+                    src="./assets/note-heart.png"
+                    alt="Силует флакона з квітами жасмину — ноти серця"
+                    width="226"
+                    height="466"
+                    class="scent-note__img"
+                  />
+                </div>
+                <div class="scent-note__copy">
+                  <h3 class="scent-note__title">Серце</h3>
+                  <div class="scent-note__desc">
+                    <p>Жасмин у двох проявах, магнолія й троянда створюють квіткову симфонію ніжності</p>
+                    <p>й сили</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="scent-note">
+                <div class="scent-note__silhouette">
+                  <img
+                    src="./assets/note-base.png"
+                    alt="Силует флакона з сандаловим деревом — базові ноти"
+                    width="226"
+                    height="466"
+                    class="scent-note__img"
+                  />
+                </div>
+                <div class="scent-note__copy">
+                  <h3 class="scent-note__title">Шлейф</h3>
+                  <div class="scent-note__desc">
+                    <p>Теплий шлейф сандалу, бензоїну й пачулі, що огортає, як обійми</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- History & Order -->
+        <section id="history" class="history-section" aria-labelledby="history-heading">
+          <div class="history-section__inner">
+            <div class="history-section__photo-wrap">
+              <img
+                src="./assets/flora-bottle.png"
+                alt="Флакон Gucci Flora Gorgeous Jasmine серед квітів жасмину та апельсинів"
+                class="history-section__photo"
+              />
+            </div>
+
+            <div class="history-section__content">
+              <div class="history-section__story">
+                <h2 id="history-heading" class="history-section__heading">
+                  Легенда Квіткового Візерунка
+                </h2>
+                <p class="history-section__text">
+                  Історія Gucci Flora бере початок у 1966 році, коли на замовлення принцеси Монако Грейс Келлі художник Вітторіо Аккорнеро створив культовий квітковий візерунок Flora. Згодом він став символом естетики Gucci та надихнув на створення парфумерної колекції, що оспівує красу природи й жіночність. Gucci Flora Gorgeous Jasmine продовжує цю історію, розкриваючи її крізь призму свободи, чуттєвості та мрійливості
+                </p>
+              </div>
+
+              <div class="order-card">
+                <div class="order-card__volume-block">
+                  <p class="order-card__label">Оберіть об’єм:</p>
+                  <div class="order-card__volumes" role="group" aria-label="Об’єм флакона">
+                    <button
+                      type="button"
+                      class="ui-btn-secondary ui-btn-secondary--chip"
+                      data-volume-id="30ml"
+                      aria-pressed="false"
+                    >
+                      30 мл
+                    </button>
+                    <button
+                      type="button"
+                      class="ui-btn-secondary ui-btn-secondary--chip is-active"
+                      data-volume-id="50ml"
+                      aria-pressed="true"
+                    >
+                      50 мл
+                    </button>
+                    <button
+                      type="button"
+                      class="ui-btn-secondary ui-btn-secondary--chip"
+                      data-volume-id="100ml"
+                      aria-pressed="false"
+                    >
+                      100 мл
+                    </button>
+                  </div>
+                </div>
+
+                <div class="order-card__footer">
+                  <div class="order-card__price-group">
+                    <span class="order-card__price-label">Вартість:</span>
+                    <span id="history-price-value" class="order-card__price-value">2 370 грн</span>
+                  </div>
+                  <button id="order-cta-btn" type="button" class="ui-btn-primary">
+                    Замовити
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Characteristics -->
+        <section
+          id="characteristics"
+          class="characteristics-section"
+          aria-labelledby="characteristics-heading"
+        >
+          <div class="characteristics-section__inner">
+            <h2 id="characteristics-heading" class="characteristics-section__heading">
+              Характеристики аромату
+            </h2>
+
+            <div class="characteristics-grid">
+              <article class="char-card">
+                <div class="char-card__top">
+                  <h3 class="char-card__title">Шлейф</h3>
+                  <span class="char-card__score">8/10</span>
+                </div>
+                <div
+                  class="char-card__track"
+                  role="progressbar"
+                  aria-label="Шлейф"
+                  aria-valuemin="0"
+                  aria-valuemax="10"
+                  aria-valuenow="8"
+                >
+                  <div class="char-card__fill" style="width: 82.4%"></div>
+                </div>
+                <p class="char-card__desc">
+                  Визначає, наскільки відчутним залишається аромат у повітрі після нанесення
+                </p>
+              </article>
+
+              <article class="char-card">
+                <div class="char-card__top">
+                  <h3 class="char-card__title">Стійкість</h3>
+                  <span class="char-card__score">7/10</span>
+                </div>
+                <div
+                  class="char-card__track"
+                  role="progressbar"
+                  aria-label="Стійкість"
+                  aria-valuemin="0"
+                  aria-valuemax="10"
+                  aria-valuenow="7"
+                >
+                  <div class="char-card__fill" style="width: 73.3%"></div>
+                </div>
+                <p class="char-card__desc">
+                  Показує, як довго аромат зберігається на шкірі
+                </p>
+              </article>
+
+              <article class="char-card">
+                <div class="char-card__top">
+                  <h3 class="char-card__title">Інтенсивність</h3>
+                  <span class="char-card__score">9/10</span>
+                </div>
+                <div
+                  class="char-card__track"
+                  role="progressbar"
+                  aria-label="Інтенсивність"
+                  aria-valuemin="0"
+                  aria-valuemax="10"
+                  aria-valuenow="9"
+                >
+                  <div class="char-card__fill" style="width: 91.9%"></div>
+                </div>
+                <p class="char-card__desc">
+                  Відображає насиченість аромату та силу його звучання
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="reviews-section" aria-labelledby="reviews-heading">
+          <div class="reviews-section__inner">
+            <div class="reviews-section__header">
+              <h2 id="reviews-heading" class="reviews-section__heading">Відгуки</h2>
+
+              <div class="reviews-section__summary">
+                <div class="review-stars" aria-label="Оцінка 5 з 5">
+                  <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                </div>
+                <span class="reviews-section__rating-text">4.9/5.0 (148 оцінок)</span>
+              </div>
+            </div>
+
+            <div class="reviews-list">
+              <img src="./assets/divider.svg" alt="" class="section-divider" aria-hidden="true" />
+
+              <!-- Review 1 -->
+              <article class="review-row">
+                <div class="review-row__meta">
+                  <div class="review-row__top-meta">
+                    <div class="review-row__author-line">
+                      <h3 class="review-row__author">Настя</h3>
+                      <span class="verified-badge">
+                        <img src="./assets/icon-check.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span>Підтверджена покупка</span>
+                      </span>
+                    </div>
+                    <p class="review-row__date">5 місяців тому</p>
+                  </div>
+                  <div class="review-stars" aria-label="Оцінка 5 з 5">
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  </div>
+                </div>
+
+                <div class="review-row__body-col">
+                  <p class="review-row__text">
+                    Для мене це той самий аромат чистоти та дзвінкої жіночності під білу футболку з джинсами. Гарний
+                  </p>
+                  <div class="review-row__footer">
+                    <div class="review-row__helpful">
+                      <span class="review-row__helpful-label">Відгук був корисним?</span>
+                      <button
+                        type="button"
+                        class="review-row__like-btn"
+                        aria-pressed="false"
+                        data-base-count="32"
+                      >
+                        <img src="./assets/icon-thumbs-up.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span data-like-count>(32)</span>
+                      </button>
+                    </div>
+                    <span class="review-row__volume">Об’єм: 50 мл</span>
+                  </div>
+                </div>
+              </article>
+
+              <img src="./assets/divider.svg" alt="" class="section-divider" aria-hidden="true" />
+
+              <!-- Review 2 -->
+              <article class="review-row">
+                <div class="review-row__meta">
+                  <div class="review-row__top-meta">
+                    <div class="review-row__author-line">
+                      <h3 class="review-row__author">Віка</h3>
+                      <span class="verified-badge">
+                        <img src="./assets/icon-check.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span>Підтверджена покупка</span>
+                      </span>
+                    </div>
+                    <p class="review-row__date">5 місяців тому</p>
+                  </div>
+                  <div class="review-stars" aria-label="Оцінка 5 з 5">
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  </div>
+                </div>
+
+                <div class="review-row__body-col">
+                  <p class="review-row__text">
+                    Для любителів жасмину, він тут дзвінкий. Замовляла для доньки, хотіла вона дуже цей парфюмчик. Вистачає одного пшику, стійкі пару годин.
+                  </p>
+                  <div class="review-row__footer">
+                    <div class="review-row__helpful">
+                      <span class="review-row__helpful-label">Відгук був корисним?</span>
+                      <button
+                        type="button"
+                        class="review-row__like-btn"
+                        aria-pressed="false"
+                        data-base-count="24"
+                      >
+                        <img src="./assets/icon-thumbs-up.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span data-like-count>(24)</span>
+                      </button>
+                    </div>
+                    <span class="review-row__volume">Об’єм: 100 мл</span>
+                  </div>
+                </div>
+              </article>
+
+              <img src="./assets/divider.svg" alt="" class="section-divider" aria-hidden="true" />
+
+              <!-- Extra Review 3 -->
+              <article class="review-row" data-extra-review hidden>
+                <div class="review-row__meta">
+                  <div class="review-row__top-meta">
+                    <div class="review-row__author-line">
+                      <h3 class="review-row__author">Олена</h3>
+                      <span class="verified-badge">
+                        <img src="./assets/icon-check.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span>Підтверджена покупка</span>
+                      </span>
+                    </div>
+                    <p class="review-row__date">3 місяці тому</p>
+                  </div>
+                  <div class="review-stars" aria-label="Оцінка 5 з 5">
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  </div>
+                </div>
+
+                <div class="review-row__body-col">
+                  <p class="review-row__text">
+                    Дуже ніжний, світлий і квітковий аромат. Жасмин звучить елегантно й зовсім не нав’язливо, чудово тримається весь день.
+                  </p>
+                  <div class="review-row__footer">
+                    <div class="review-row__helpful">
+                      <span class="review-row__helpful-label">Відгук був корисним?</span>
+                      <button
+                        type="button"
+                        class="review-row__like-btn"
+                        aria-pressed="false"
+                        data-base-count="19"
+                      >
+                        <img src="./assets/icon-thumbs-up.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span data-like-count>(19)</span>
+                      </button>
+                    </div>
+                    <span class="review-row__volume">Об’єм: 50 мл</span>
+                  </div>
+                </div>
+              </article>
+
+              <img
+                src="./assets/divider.svg"
+                alt=""
+                class="section-divider"
+                aria-hidden="true"
+                data-extra-review
+                hidden
+              />
+
+              <!-- Extra Review 4 -->
+              <article class="review-row" data-extra-review hidden>
+                <div class="review-row__meta">
+                  <div class="review-row__top-meta">
+                    <div class="review-row__author-line">
+                      <h3 class="review-row__author">Марина</h3>
+                      <span class="verified-badge">
+                        <img src="./assets/icon-check.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span>Підтверджена покупка</span>
+                      </span>
+                    </div>
+                    <p class="review-row__date">2 місяці тому</p>
+                  </div>
+                  <div class="review-stars" aria-label="Оцінка 5 з 5">
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                    <img src="./assets/icon-star-filled.svg" alt="" width="16" height="16" aria-hidden="true" />
+                  </div>
+                </div>
+
+                <div class="review-row__body-col">
+                  <p class="review-row__text">
+                    Флакон — справжня естетика на туалетному столику, а сам аромат дарує відчуття весни й легкості з першої секунди.
+                  </p>
+                  <div class="review-row__footer">
+                    <div class="review-row__helpful">
+                      <span class="review-row__helpful-label">Відгук був корисним?</span>
+                      <button
+                        type="button"
+                        class="review-row__like-btn"
+                        aria-pressed="false"
+                        data-base-count="14"
+                      >
+                        <img src="./assets/icon-thumbs-up.svg" alt="" width="16" height="16" aria-hidden="true" />
+                        <span data-like-count>(14)</span>
+                      </button>
+                    </div>
+                    <span class="review-row__volume">Об’єм: 30 мл</span>
+                  </div>
+                </div>
+              </article>
+
+              <img
+                src="./assets/divider.svg"
+                alt=""
+                class="section-divider"
+                aria-hidden="true"
+                data-extra-review
+                hidden
+              />
+            </div>
+
+            <div class="reviews-section__cta">
+              <button
+                id="toggle-reviews-btn"
+                type="button"
+                class="ui-btn-secondary ui-btn-secondary--default"
+              >
+                Переглянути більше
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="site-footer">
+        <div class="site-footer__inner">
+          <a href="#" class="site-footer__brand">
+            <span>GUCCI FLORA</span>
+            <span>GORGEOUS JASMINE</span>
+          </a>
+
+          <nav aria-label="Навігація в підвалі">
+            <ul class="site-footer__links">
+              <li><a href="#about" class="site-footer__link">Про аромат</a></li>
+              <li><a href="#notes" class="site-footer__link">Ноти</a></li>
+              <li><a href="#history" class="site-footer__link">Історія</a></li>
+              <li><a href="#characteristics" class="site-footer__link">Характеристики</a></li>
+              <li><a href="#reviews" class="site-footer__link">Відгуки</a></li>
+            </ul>
+          </nav>
+        </div>
+      </footer>
+
+      <!-- Cart & Checkout Drawer -->
+      <div
+        id="cart-backdrop"
+        class="cart-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cart-drawer-title"
+        hidden
+      >
+        <aside class="cart-drawer">
+          <div class="cart-drawer__header-group">
+            <div class="cart-drawer__header">
+              <h2 id="cart-drawer-title" class="cart-drawer__title">Кошик</h2>
+              <button
+                id="close-cart-btn"
+                type="button"
+                class="cart-drawer__close"
+                aria-label="Закрити кошик"
+              >
+                <img src="./assets/icon-cross.svg" alt="" width="24" height="24" aria-hidden="true" />
+              </button>
+            </div>
+
+            <div class="cart-steps" aria-label="Етапи оформлення">
+              <button
+                type="button"
+                class="cart-steps__item is-active"
+                data-cart-step-btn="products"
+              >
+                <img src="./assets/step-dot-active.svg" alt="" width="8" height="8" aria-hidden="true" />
+                <span>Товар</span>
+              </button>
+
+              <button
+                type="button"
+                class="cart-steps__item"
+                data-cart-step-btn="delivery"
+                disabled
+              >
+                <img src="./assets/step-dot-inactive.svg" alt="" width="8" height="8" aria-hidden="true" />
+                <span>Доставка</span>
+              </button>
+
+              <button
+                type="button"
+                class="cart-steps__item"
+                data-cart-step-btn="payment"
+                disabled
+              >
+                <img src="./assets/step-dot-inactive.svg" alt="" width="8" height="8" aria-hidden="true" />
+                <span>Оплата</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="cart-drawer__body">
+            <!-- Step 1: Products -->
+            <div class="cart-products" data-cart-panel="products">
+              <div class="cart-item-card">
+                <div class="cart-item-card__thumb">
+                  <img
+                    src="./assets/cart-product.png"
+                    alt="Gucci Flora Gorgeous Jasmine"
+                    class="cart-item-card__img"
+                  />
+                </div>
+                <div class="cart-item-card__info">
+                  <p class="cart-item-card__title">
+                    GUCCI FLORA
+                    <br />
+                    GORGEOUS JASMINE
+                  </p>
+                </div>
+              </div>
+
+              <div class="cart-products__volumes">
+                <p class="cart-products__label">Оберіть об’єм:</p>
+                <div class="cart-products__volume-grid" role="group" aria-label="Об’єм у кошику">
+                  <button
+                    type="button"
+                    class="ui-btn-secondary ui-btn-secondary--chip"
+                    data-volume-id="30ml"
+                    aria-pressed="false"
+                  >
+                    30 мл
+                  </button>
+                  <button
+                    type="button"
+                    class="ui-btn-secondary ui-btn-secondary--chip is-active"
+                    data-volume-id="50ml"
+                    aria-pressed="true"
+                  >
+                    50 мл
+                  </button>
+                  <button
+                    type="button"
+                    class="ui-btn-secondary ui-btn-secondary--chip"
+                    data-volume-id="100ml"
+                    aria-pressed="false"
+                  >
+                    100 мл
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Delivery -->
+            <div class="cart-form" data-cart-panel="delivery" hidden>
+              <h3 class="cart-form__heading">Контактні дані та доставка</h3>
+
+              <div class="cart-form__fields">
+                <div class="ui-field">
+                  <label for="checkout-email" class="ui-field__label">Email</label>
+                  <input
+                    id="checkout-email"
+                    type="email"
+                    autocomplete="email"
+                    value="olena@example.com"
+                    placeholder="olena@example.com"
+                    class="ui-field__input"
+                  />
+                  <span id="error-email" class="ui-field__error"></span>
+                </div>
+
+                <div class="ui-field">
+                  <label for="checkout-name" class="ui-field__label">ПІБ (Отримувач)</label>
+                  <input
+                    id="checkout-name"
+                    type="text"
+                    autocomplete="name"
+                    value="Олена Ковальчук"
+                    placeholder="Олена Ковальчук"
+                    class="ui-field__input"
+                  />
+                  <span id="error-name" class="ui-field__error"></span>
+                </div>
+
+                <div class="ui-field">
+                  <label for="checkout-phone" class="ui-field__label">Телефон</label>
+                  <input
+                    id="checkout-phone"
+                    type="tel"
+                    autocomplete="tel"
+                    value="+380 (98) 765-43-21"
+                    placeholder="+380 (98) 765-43-21"
+                    class="ui-field__input"
+                  />
+                  <span id="error-phone" class="ui-field__error"></span>
+                </div>
+
+                <div class="ui-field">
+                  <label for="checkout-post" class="ui-field__label">Відділення Нової Пошти</label>
+                  <input
+                    id="checkout-post"
+                    type="text"
+                    value="м. Київ, відділення №42"
+                    placeholder="м. Київ, відділення №42"
+                    class="ui-field__input"
+                  />
+                  <span id="error-post" class="ui-field__error"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Payment -->
+            <div class="cart-form" data-cart-panel="payment" hidden>
+              <div class="cart-quick-pay">
+                <h3 class="cart-form__heading">Швидка оплата</h3>
+                <button id="quick-pay-btn" type="button" class="ui-btn-branded">
+                  Apple Pay / Google Pay
+                </button>
+              </div>
+
+              <div class="cart-form__fields cart-form__fields--payment">
+                <div class="ui-field">
+                  <label for="checkout-card" class="ui-field__label">
+                    Номер банківської картки
+                  </label>
+                  <input
+                    id="checkout-card"
+                    type="text"
+                    inputmode="numeric"
+                    maxlength="19"
+                    value="4149 8492 0184 4281"
+                    placeholder="4149 8492 0184 4281"
+                    class="ui-field__input"
+                  />
+                  <span id="error-card" class="ui-field__error"></span>
+                </div>
+
+                <div class="cart-form__row">
+                  <div class="ui-field ui-field--small">
+                    <label for="checkout-expiry" class="ui-field__label">Термін дії</label>
+                    <input
+                      id="checkout-expiry"
+                      type="text"
+                      inputmode="numeric"
+                      maxlength="5"
+                      value="10/28"
+                      placeholder="10/28"
+                      class="ui-field__input ui-field__input--center"
+                    />
+                    <span id="error-expiry" class="ui-field__error"></span>
+                  </div>
+
+                  <div class="ui-field ui-field--small">
+                    <label for="checkout-cvc" class="ui-field__label">CVC / CVV</label>
+                    <input
+                      id="checkout-cvc"
+                      type="password"
+                      inputmode="numeric"
+                      maxlength="3"
+                      value="345"
+                      placeholder="..."
+                      class="ui-field__input ui-field__input--center"
+                    />
+                    <span id="error-cvc" class="ui-field__error"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Success -->
+            <div class="cart-success" data-cart-panel="success" hidden>
+              <div class="cart-success__headings">
+                <p class="cart-success__kicker">Замовлення Підтверджено</p>
+                <h3 class="cart-success__title">Дякуємо за покупку!</h3>
+              </div>
+
+              <div class="cart-success__notice">
+                <p>
+                  SMS-сповіщення з номером накладної Нової Пошти надіслано на вказаний номер.
+                </p>
+              </div>
+
+              <button
+                id="return-to-site-btn"
+                type="button"
+                class="ui-btn-primary ui-btn-primary--full"
+              >
+                Повернутись до сайту
+              </button>
+            </div>
+          </div>
+
+          <div id="cart-footer" class="cart-drawer__footer">
+            <div class="cart-drawer__total">
+              <span>Разом:</span>
+              <span id="cart-total-value"><strong>2 370</strong> грн</span>
+            </div>
+
+            <button
+              id="cart-continue-btn"
+              type="button"
+              class="ui-btn-primary ui-btn-primary--full"
+            >
+              Оформити замовлення
+            </button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
